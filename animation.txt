@@ -1,0 +1,91 @@
+
+// animation de glissemant un texte:
+@keyframes slide {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.bienvenu {
+  animation: slide 1s ease-out;
+}
+
+______________________________________________________
+.bienvenu {
+  animation: fade 2s ease-in-out;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+_____________________________________________________________
+.bienvenu {
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+___________________________________________________________________
+.bienvenu {
+  animation: slide-down 1s ease-out forwards;
+}
+
+@keyframes slide-down {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+
+__________________________________________________________________
+.bienvenu {
+  animation: rainbow 3s linear infinite;
+}
+
+@keyframes rainbow {
+  0% { color: red; }
+  25% { color: orange; }
+  50% { color: yellow; }
+  75% { color: green; }
+  100% { color: blue; }
+}
+__________________________________________________________________________
+.bienvenu {
+  color: #fff;
+  text-shadow: 0 0 10px #fff,
+               0 0 20px #ff0080,
+               0 0 30px #ff0080,
+               0 0 40px #ff0080;
+  animation: neon-glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes neon-glow {
+  from {
+    text-shadow: 0 0 5px #fff,
+                 0 0 10px #ff0080,
+                 0 0 20px #ff0080;
+  }
+  to {
+    text-shadow: 0 0 20px #fff,
+                 0 0 30px #ff0080,
+                 0 0 40px #ff0080;
+  }
+}

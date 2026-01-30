@@ -1,0 +1,19 @@
+/*.blob_text{
+  position: absolute;
+  top: 20%;
+  left : 600px;
+  transform: translate(-50% , -50%);
+  font-size: 50px;
+  font-weight: bold;
+  text-align: center;
+  z-index: 10;
+  color: #26667F;
+  /*animation: slide1 1s ease-out;*/
+ /* white-space: normal;
+  max-width: 300px;   /* <<--- IMPORTANT : limite la largeur */
+  /*white-space: normal;
+}*/
+
+.blob_text{
+    color: #26667F;
+}

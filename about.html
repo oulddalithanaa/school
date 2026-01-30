@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="about.css">
+</head>
+<body>
+     <nav>
+        <Ul>
+            <img src="p2.png" alt="p2" >
+            <li><a href="index.html">home</a></li>
+            <li><a href="about.html">about</a></li>
+            <li><a href="courses.html">courses</a></li>
+            <li><a href="cantact.html">cantact</a></li>
+
+
+            
+        
+        
+        </Ul>
+    </nav>
+
+    <!--div class="presentation">
+        <h1> <i>who are we ?</i></h1>
+        <p>Our school is a private training center specializing in foreign language teaching and modern technology.
+
+We support children, teenagers, and adults in their learning through simple, practical, and effective teaching methods.</p>
+        
+    </div-->
+
+
+
+    <h1 class="presentation">
+    <span>w</span><span>h</span><span>o</span><span> </span>
+    <span>w</span><span>e</span> <span></span><span>a</span><span>r</span><span>e</span><span> </span><span>?</span> <br>
+    </h1>
+
+    <p class="paragraphe">
+  <span>Our </span> <span>school </span> <span>is </span> <span>a</span> <span> private </span> <span>training </span> <span>center </span> <span>specializing </span> <span>in </span> <span>foreign </span> <span>language</span> <span> teaching </span> <span>and </span> <span>modern </span> <span>technology. </span>
+
+<span>We </span> <span>support </span> <span>children,</span> <span>teenagers,</span> <span>and</span> <span> adults </span> <span>in </span> <span>their </span> <span>learning </span> <span>through</span> <span> simple, </span> <span>practical,</span> <span>and</span> <span> effective</span> <span> teaching </span> <span>methods.</span> </p>
+
+
+      <h1 class="presentation">
+        <span>O</span><span>u</span><span>r</span> <span>mission</span>
+      </h1>
+  
+
+
+
+
+
+  <p class="paragraphe">
+  <span>we</span> <span>are</span> <span>a</span> <span>school</span> <span>specializing</span> <span>in</span> <span>teaching</span> <span>languages</span> <span>langues</span> <span>and</span> <span>modern</span> <span>technologies</span> 
+</p>
+
+
+    
+
+
+
+
+<h2 class="presentation"><span>N</span><span>o</span><span>s</span> <span>f</span><span>o</span><span>r</span><span>m</span><span>a</span><span>t</span><span>i</span><span>o</span><span>n</span><span>s</span></h2>
+<ul class="paragraphe">
+  <li><span>English</span></li>
+  <li><span>French</span></li>
+  <li><span>Spanish</span></li>
+  <li><span>Italian</span></li>
+  <li><span>Robotic and Arduino</span></li>
+  <li><span>technologie and programming</span></li>
+</ul>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  
+
+
+  <!--h1 class="text-3d">Our school is a private training center specializing in foreign language teaching and modern technology.
+
+We support children, teenagers, and adults in their learning through simple, practical, and effective teaching methods.</h1>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script-->
+
+
+<script>
+  gsap.from(".presentation span", {
+    y: 100,
+    opacity: 0,
+    duration: 1,
+    stagger: 0.08,
+    ease: "power4.out"
+  });
+
+
+
+
+
+  gsap.from(".paragraphe span", {
+    y: 100,
+    opacity: 0,
+    duration: 1,
+    stagger: 0.08,
+    ease: "power4.out"
+  });
+
+
+
+
+
+
+
+
+
+  
+
+
+    
+  
+
+   /*const cards = document.querySelectorAll('.presentation');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        } else {
+          entry.target.classList.remove('visible');
+        }
+      });
+    }, {
+      threshold: 0.2
+    });
+
+    cards.forEach(card => observer.observe(card));*/
+
+
+    
+    /*const title = document.querySelector('.presentation');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          gsap.to(entry.target.querySelectorAll('span'), {
+            y: 0,
+            opacity: 1,
+            duration: 1,
+            stagger: 0.08,
+            ease: "power4.out"
+          });
+          observer.unobserve(entry.target); // animation une seule fois
+        }
+      });
+    }, {
+      threshold: 0.3
+    });
+
+    observer.observe(title);*/
+
+
+
+
+
+    const title = document.querySelector(".presentation");
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      gsap.to(entry.target.querySelectorAll("span"), {
+        y: 0,
+        opacity: 1,
+        duration: 1,
+        stagger: 0.08,
+        ease: "power4.out"
+      });
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.3 });
+
+observer.observe(title);
+
+  /*gsap.from(".text-3d", {
+  duration: 1.5,
+  rotationX: 90,
+  z: -300,
+  opacity: 0,
+  ease: "power4.out"
+});*/
+</script>
+</body>
+</html>
